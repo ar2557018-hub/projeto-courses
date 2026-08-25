@@ -1,0 +1,24 @@
+{
+  "name": "projeto-courses",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "create": "tsx src/Courses/create.ts",
+    "findAll": "tsx src/Courses/findAll.ts",
+    "findById": "tsx src/Courses/findById.ts",
+    "update": "tsx src/Courses/update.ts",
+    "delete": "tsx src/Courses/delete.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "prisma": "^5.22.0",
+    "tsx": "^4.23.12",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0"
+  }
+}
